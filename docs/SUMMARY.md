@@ -1,6 +1,7 @@
 # Table of contents
 
 * [What is Democracy Distributed?](README.md)
+* [Page 1](page-1.md)
 
 ## Understand
 
@@ -26,6 +27,7 @@
 
 * [Key concepts](build/key-concepts.md)
 * [Architecture overview](build/architecture-overview.md)
+* [Understand Permissions](build/understand-permissions.md)
 * [The Sankey (Financial Visualization)](build/sankey.md)
 * [API reference](build/api-reference.md)
 * [Caching](build/caching.md)
