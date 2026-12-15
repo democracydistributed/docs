@@ -1,3 +1,4 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: Democracy Distributed Docs
   structure:
@@ -8,3 +9,10 @@ site:
       default: true
       content:
         directory: ./docs
+    - type: space
+      key: space-1
+      title: Imported content
+      path: imported-content
+      draft: true
+      content:
+        directory: ./imported-content
